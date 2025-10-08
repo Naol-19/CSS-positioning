@@ -1,5 +1,5 @@
 div {
-  position: fixed;
+  position: absolute;
   padding: 10px 20px;
   background-color: transparent;
   color: rgb(10, 1, 1);
@@ -40,12 +40,5 @@ div {
   background-color: transparent;
 }
 body{
-    background-image: url(AA1.avif);
-    background-size: 98%;
-    background-position:center  ;
-    background-repeat:no-repeat ;
-    margin: 0;
-    height: 100vh;
-
+  background-color: aqua;
 }
-    
