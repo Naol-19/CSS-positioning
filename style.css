@@ -1,5 +1,5 @@
 div {
-  position: absolute;
+  position: fixed;
   padding: 10px 20px;
   background-color: transparent;
   color: rgb(10, 1, 1);
@@ -42,3 +42,4 @@ div {
 body{
   background-color: aqua;
 }
+
